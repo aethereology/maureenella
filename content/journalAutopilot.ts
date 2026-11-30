@@ -407,4 +407,148 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "how-to-make-wedding-makeup-last-all-day": {
+    metaTitle: "How to Make Wedding Makeup Last All Day",
+    excerpt:
+      "Wedding makeup lasts when you prep your skin, use long-wear formulas, set each layer, and carry a small touch-up kit. Here is the full plan, step by step.",
+    image: "/images/journal/how-to-make-wedding-makeup-last-all-day.jpg",
+    imageAlt:
+      "Maureen Ella in a black top holding a compact mirror in one hand and dusting powder onto her cheek with a brush in the other",
+    imagePosition: "center 40%",
+    datePublished: "2026-11-30",
+    body: [
+      {
+        type: "p",
+        text: "Wedding makeup lasts all day when four things work together: well-prepped skin, long-wear products, thin layers that are set as you go, and a small touch-up kit within reach. No single product does the job alone. Most of the work happens before any makeup touches your face, and the rest is about keeping the look light so there is less to fade.",
+      },
+      { type: "h2", text: "Does skin prep really change how long makeup lasts?" },
+      {
+        type: "p",
+        text: "Yes. Makeup sits on your skin, so the skin underneath matters. Hydrated, calm skin holds color more evenly than dry or irritated skin. Stay with the routine you already know in the weeks before the wedding, and drink water. Rest helps more than any product, so protect your sleep the night before if you can.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Skip new skincare products close to the date. A surprise reaction is the fastest way to lose a smooth base.",
+          "If you exfoliate, do it a day or two ahead with something you already use, and keep it gentle.",
+          "On the morning, keep your routine simple and let moisturizer settle before makeup starts.",
+          "Ask your artist before you apply sunscreen. Some formulas can show up pale in flash photos.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you have a skin concern, or you are thinking about a facial or any treatment, talk to a licensed esthetician or a dermatologist about timing. Your makeup artist can work with your skin, but they cannot treat it.",
+      },
+      { type: "h2", text: "What makes a base last through a long day?" },
+      {
+        type: "p",
+        text: "Thin, well-set layers last longer than one thick layer. Heavy coverage tends to crease and shift, and the more you stack, the more there is to maintain. A skilled artist builds coverage only where you need it, then sets it so the layers stay put.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A primer chosen for your skin type helps makeup sit in the skin instead of on top of it.",
+          "A long-wear or transfer-resistant foundation holds up better to a full day of hugs and photos.",
+          "Cream products bond to the skin, so cream blush and cream contour often wear better than loose powder alone.",
+          "Powder is a setting tool. A light touch where you tend to shine, usually the center of the face, is usually enough.",
+          "A finishing spray goes on last to help the whole look settle together.",
+        ],
+      },
+      { type: "h2", text: "How do I keep my eye makeup from creasing or smudging?" },
+      {
+        type: "p",
+        text: "Eyes are the first place makeup moves, because the skin there is thin and you blink all day. A lid primer or cream base under shadow helps color grip. Waterproof mascara is a common choice for wedding days, since happy tears are likely. If you plan to wear lashes, wear them at your preview so you know the band feels comfortable for hours.",
+      },
+      {
+        type: "p",
+        text: "One caution: very long-wear formulas can be hard to remove. Have a gentle remover ready for that night, and do not scrub your eyes.",
+      },
+      { type: "h2", text: "What about lipstick that survives kisses and toasts?" },
+      {
+        type: "p",
+        text: "Lips take the most wear, because you talk, eat, drink, and kiss. Lining the whole lip, not only the edge, gives lipstick something to grip. Choose a long-wear lipstick or stain, and ask your artist about a thin layer of color rather than a heavy one. Deeper shades show wear faster, so the exact shade belongs in your touch-up kit. The Journal has a guide to wedding day lip colors if you are still deciding.",
+      },
+      { type: "h2", text: "What should I avoid on the morning of the wedding?" },
+      {
+        type: "ul",
+        items: [
+          "Trying a new product, even a trendy one. Use what has been tested at your preview.",
+          "Rubbing your face. Blot tears with a clean tissue and press, do not wipe.",
+          "Touching your face throughout the morning. Hands carry oil and move makeup.",
+          "Heavy moisturizer or oil right before makeup. Give skin time to absorb first.",
+          "Leaving the house with makeup done too early. Makeup applied closer to your departure time tends to look fresher longer.",
+        ],
+      },
+      { type: "h2", text: "How much does the hair and the dress matter?" },
+      {
+        type: "p",
+        text: "More than most brides expect. A veil, a high collar, or a fitted neckline can brush against your cheeks and jaw and move foundation as you turn. Tell your artist what you are wearing so they can set those areas well. Wear a button-front top or robe while you get ready, so nothing has to be pulled over your face once makeup is done. Ask your dress helper to hold a clean cloth or tissue under the neckline as you step in, too.",
+      },
+      { type: "h2", text: "What belongs in a wedding day touch-up kit?" },
+      {
+        type: "p",
+        text: "Keep it small, because you will not want a big bag in your hands. Hand it to a bridesmaid or your maid of honor so you can stay in the moment.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Blotting papers for shine, used before any powder.",
+          "A small pressed or loose powder with a tiny brush or puff.",
+          "Your exact lip color, plus a lip liner or small lip brush.",
+          "A pocket mirror.",
+          "Cotton swabs for tidying smudges. Dab with a little water, then blot.",
+          "A mini setting spray, if your artist recommends one.",
+          "Lash glue, if you are wearing lashes.",
+        ],
+      },
+      { type: "h2", text: "Does Northeast Florida weather change the plan?" },
+      {
+        type: "p",
+        text: "A little. Warm, damp air in St. Augustine, Jacksonville, Palm Coast, and along the coast can make skin shine sooner, especially for outdoor ceremonies and receptions by the water. Cream-based products, a good setting step, and blotting papers help. Your artist can also plan the timing so makeup is finished close to when you leave, which helps it look fresh at the ceremony. A preview is the best place to test how your look behaves in the weather you expect.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like a look planned to last through your whole wedding day, share your date, venue, and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I use setting spray on my wedding day?",
+        answer:
+          "Many artists use a finishing spray as the last step because it helps the layers settle together. Test it at your preview first, since you want to be sure your skin is comfortable with it.",
+      },
+      {
+        question: "How do I stop my makeup from looking cakey?",
+        answer:
+          "Keep layers thin and prep skin well. Hydrated skin takes makeup more smoothly, and a light touch with powder keeps the finish from looking heavy or flat in photos.",
+      },
+      {
+        question: "Can I wear waterproof mascara on my wedding day?",
+        answer:
+          "Yes, and many brides do because of happy tears. Try it at your preview, and keep a gentle makeup remover handy because some waterproof formulas take extra care to take off.",
+      },
+      {
+        question: "Who should carry my touch-up kit during the wedding?",
+        answer:
+          "A trusted bridesmaid, your maid of honor, or a family member works well. Show them what is inside before the ceremony so they can help quickly without interrupting the day.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/wedding-hair-makeup-timeline-st-augustine",
+        title: "Build Your Beauty Timeline",
+        description: "Plan a calm, on-time wedding morning in St. Augustine.",
+      },
+      {
+        href: "/bridal/prep-guides/makeup-prep",
+        title: "Bridal Makeup Prep Guide",
+        description: "Skin prep and planning ahead of your wedding day.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
