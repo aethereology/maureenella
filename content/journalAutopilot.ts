@@ -551,4 +551,142 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "bridal-emergency-kit-checklist": {
+    metaTitle: "Bridal Emergency Kit Checklist",
+    excerpt:
+      "A bridal emergency kit covers beauty touch-ups, quick dress fixes, comfort, and just-in-case items. Here is a practical checklist and who should carry it.",
+    image: "/images/journal/bridal-emergency-kit-checklist.jpg",
+    imageAlt:
+      "Flatlay on a white surface of a canvas pouch marked Bride with false lashes, a lipstick, a makeup sponge, makeup remover wipe, eye patch, and a hairbrush",
+    imagePosition: "center",
+    datePublished: "2026-12-02",
+    body: [
+      {
+        type: "p",
+        text: "A good bridal emergency kit is small and sorted into four groups: beauty touch-ups, quick dress and accessory fixes, comfort items, and a few just-in-case extras. You do not need to pack for every disaster. Pack for the problems that actually happen, like a loose pin, a smudge, a snag, or a headache, and give the bag to someone who will stay close to you.",
+      },
+      { type: "h2", text: "What beauty items belong in a bridal emergency kit?" },
+      {
+        type: "p",
+        text: "Think of this as the repair side of your look. Your makeup artist can tell you what suits your skin and style, so ask what they recommend before you buy anything new. Many wedding guides, including those from The Knot and Zola, agree on the same core beauty items.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Bobby pins in a color that matches your hair, plus a few hair elastics.",
+          "A small can of hairspray, if your stylist recommends one for your style.",
+          "Blotting papers for shine, used before any powder.",
+          "Your exact lip color, or a small sample of it. Ask your artist if they can set one aside for you.",
+          "Cotton swabs and tissues to tidy a smudge or catch a happy tear.",
+          "A pocket mirror, so you can check yourself without hunting for a bathroom.",
+          "Lash glue, if you are wearing lashes.",
+          "Makeup remover wipes, for the end of the night.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you want a deeper look at the makeup side, the Journal has a full guide to making wedding makeup last, including a short touch-up kit list. This checklist is the wider version, covering everything else that can go sideways.",
+      },
+      { type: "h2", text: "What dress and accessory fixes should I pack?" },
+      {
+        type: "p",
+        text: "Most dress problems are small. A hem catches, a strap shifts, a button loosens, or something spills. A few tools solve nearly all of it in under a minute.",
+      },
+      {
+        type: "ul",
+        items: [
+          "A mini sewing kit with thread that matches your dress.",
+          "Safety pins in a couple of sizes.",
+          "Fashion tape for straps, necklines, and gaps.",
+          "A stain-removal pen or wipe for food and drink spills.",
+          "A nail file, since a chipped nail can snag lace and tulle.",
+          "Spare earring backs and a few extra hair accessories.",
+          "A small lint roller for dark suits and fabric that attracts hair.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tell your dress helper, usually a bridesmaid or your mom, where the pins and tape are. Small repairs go faster when you are not the one searching the bag.",
+      },
+      { type: "h2", text: "What comfort items make the day easier?" },
+      {
+        type: "p",
+        text: "Wedding days are long, and brides often forget to eat or drink. Comfort items keep you steady, which helps you look and feel like yourself in photos.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Snacks that will not stain your dress or lipstick, such as a bar or crackers.",
+          "A water bottle with a straw, so you can sip without disturbing lip color.",
+          "Pain reliever, antacids, and any medication you take regularly.",
+          "Bandages or blister pads for new shoes, and a pair of flat shoes for the reception.",
+          "Deodorant, a small hand lotion, and lip balm.",
+          "A phone charger and a little cash for tips or surprises.",
+          "A compact fan or a small umbrella, depending on the venue.",
+        ],
+      },
+      { type: "h2", text: "Does Northeast Florida change what I should pack?" },
+      {
+        type: "p",
+        text: "A little. Warm, damp air in St. Augustine, Jacksonville, Palm Coast, and along the beaches can make skin shine sooner and soften hair that was set to hold. For outdoor ceremonies and receptions near the water, add extra blotting papers, a few more bobby pins, and a small fan. A sudden shower is common in Florida, so a clear umbrella is worth the space, and it keeps your veil and hair protected during photos. If you are planning a beach ceremony, ask your stylist what will help your style hold up in the wind.",
+      },
+      { type: "h2", text: "Who should carry the emergency kit?" },
+      {
+        type: "p",
+        text: "Choose one calm, organized person and name them ahead of time. Most guides suggest the maid of honor, a trusted bridesmaid, or a close relative, and some wedding planners keep one on hand too. Show that person what is inside, and make sure they know where it will be during the ceremony and the reception.",
+      },
+      {
+        type: "p",
+        text: "If your ceremony and reception are in different places, plan for the kit to travel with the group. A small version can ride with you in the car, with the full kit going ahead to the reception. Do not leave it to the last person out of the room.",
+      },
+      { type: "h2", text: "When should I pack it?" },
+      {
+        type: "p",
+        text: "Pack it a week or so before the wedding, not the night before. That gives you time to replace anything missing, test that the lipstick and lash glue still work, and ask your artist about last details at your preview or final check-in. Keep the kit by the door with your dress and shoes so it leaves the house with you.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your wedding morning, including what to keep close for touch-ups, share your date, venue, and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I put my lipstick in my wedding emergency kit?",
+        answer:
+          "Yes, especially the exact shade your artist used. Lips wear off first with eating, drinking, and kisses, and a matching color means a quick fix instead of a mismatched touch-up.",
+      },
+      {
+        question: "Can my bridesmaids add things to my emergency kit?",
+        answer:
+          "They can, and it often helps. Each bridesmaid might bring one thing she knows she will use, like pain reliever, snacks, or hair pins, so the kit does not depend on one bag.",
+      },
+      {
+        question: "Do I need an emergency kit if my hair and makeup artist stays?",
+        answer:
+          "A small one still helps. Artists often leave after the morning appointments, so a few touch-up items and dress fixes should be ready for the ceremony, photos, and reception.",
+      },
+      {
+        question: "Is a ready-made bridal emergency kit worth buying?",
+        answer:
+          "It can save time, but check what is inside against your own list. Add your lip color, medication, and dress-matching thread, then remove anything you know you will not use.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/how-to-make-wedding-makeup-last-all-day",
+        title: "How to Make Wedding Makeup Last All Day",
+        description: "Skin prep, setting, and a small touch-up kit.",
+      },
+      {
+        href: "/bridal/prep-guides/makeup-prep",
+        title: "Bridal Makeup Prep Guide",
+        description: "Skin prep and planning ahead of your wedding day.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
