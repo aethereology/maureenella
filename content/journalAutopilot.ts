@@ -689,4 +689,128 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "when-to-get-nails-done-before-wedding": {
+    metaTitle: "When to Get Your Nails Done Before a Wedding",
+    excerpt:
+      "Book your wedding manicure the day before, or two days out if life is busy. Gel and dip give you more wiggle room. Here is how to time it and what to ask for.",
+    image: "/images/journal/when-to-get-nails-done-before-wedding.jpg",
+    imageAlt:
+      "Close-up of a groom placing a ring on a bride's hand during a beach ceremony, her nails in a soft, glossy white manicure",
+    imagePosition: "center",
+    datePublished: "2026-12-04",
+    body: [
+      {
+        type: "p",
+        text: "Most wedding guides agree: get your nails done the day before your wedding, or two days before if your schedule is tight. That keeps the color fresh and the edges clean, with little time to chip or smudge. Gel and dip hold up well, so they give you more flexibility. Regular polish is the one to keep closest to the wedding. Plan a trial manicure well ahead, so the wedding appointment is just a repeat of something you already love.",
+      },
+      { type: "h2", text: "Does the type of manicure change when I should book?" },
+      {
+        type: "p",
+        text: "Yes. How long your nails stay perfect depends on what is on them, and wedding sites and nail experts tend to sort the options this way.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Regular polish: looks beautiful but chips the easiest. Book it the day before, or the morning of if your timeline allows.",
+          "Gel polish: more forgiving, since it is cured under a lamp and resists chipping. Many brides book it a day or two out. It needs soaking to remove, so plan that for after the honeymoon.",
+          "Dip powder: thicker than gel and very durable, with a more natural look than acrylic. A good pick if you want your nails to last through the trip afterward.",
+          "Acrylic or extensions: the strongest option, and the best for longer or more dramatic shapes. They can be harder on natural nails, so ask a licensed nail technician what suits yours.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you already wear one of these, tell your nail technician about your wedding date. Fresh nails a day or two before the wedding are almost always better than old nails that are growing out.",
+      },
+      {
+        type: "p",
+        text: "It also helps to think about the whole weekend. If you have a rehearsal dinner, a bridal brunch, or a welcome party, a manicure done the day before the wedding will still look polished at all of them. Choose a finish that can handle packing, zippers, and a lot of hugging, and you will not be worrying about your hands once the day begins.",
+      },
+      { type: "h2", text: "Should I do a trial manicure first?" },
+      {
+        type: "p",
+        text: "It is worth it. A trial lets you see your color on your own hands, in daylight, next to your ring. Colors can look different on the nail than in the bottle, and they change again under indoor lighting and outside in photos. Bridal sources suggest booking the trial well ahead, even months before for a custom design, and some suggest pairing it with your hair and makeup trial so everything is decided at once.",
+      },
+      {
+        type: "p",
+        text: "Bring a photo of your dress, your bouquet colors, and your jewelry. Ask your technician to take notes on the exact shade, shape, and finish so the wedding appointment goes smoothly.",
+      },
+      { type: "h2", text: "What nail color and shape look best in ring photos?" },
+      {
+        type: "p",
+        text: "Soft neutrals, sheer pinks, and milky whites are the most common bridal choices. They pair with almost any dress and bouquet, and they do not pull attention from your ring. A tiny chip also shows far less on a neutral shade than on a bold one. If you want more personality, a little shimmer over a neutral base or one accent finger is a gentle way to do it.",
+      },
+      {
+        type: "p",
+        text: "For shape, rounder and softer tends to photograph well and hold up better through a long day. Short ovals, squovals, and soft almonds are the favorites. Longer or sharper shapes are easier to snag on a veil, lace, or buttons. If you are adding crystals or 3D details, ask for them to be set in gel or another durable product so they do not fall off during hugs.",
+      },
+      { type: "h2", text: "How do nails fit with my hair and makeup schedule?" },
+      {
+        type: "p",
+        text: "Nails should be finished before your hair and makeup begin, not squeezed in around them. A wet or just-polished set is easy to smudge while you are being styled, getting into your dress, and holding a bouquet. If you are doing a spray tan, color services, or a facial, finish those first and book your nails after them. Your nails then stay clean and untouched on the wedding morning.",
+      },
+      {
+        type: "p",
+        text: "If your ceremony is late in the day, you may be able to book nails the morning of. Check this with your whole beauty plan in mind, because your hair and makeup artist will want you relaxed and ready on time.",
+      },
+      { type: "h2", text: "Does Florida weather affect wedding nails?" },
+      {
+        type: "p",
+        text: "A little. Humidity in St. Augustine, Jacksonville, Palm Coast, and along the beaches can make skin and nails feel softer, and sunscreen, sand, and hand sanitizer all wear on polish. If you are marrying outdoors or near the water, a durable gel or dip finish with a good top coat is a smart choice. Ask your nail technician to seal the edges well. Keep a small bottle of nail glue or a clear top coat in your emergency kit for a quick fix.",
+      },
+      { type: "h2", text: "What should I do the week of my wedding?" },
+      {
+        type: "ul",
+        items: [
+          "Moisturize your hands and cuticles every night, and wear gloves for cleaning or dishes.",
+          "Skip heavy scrubbing, picking, and any new nail products.",
+          "Do not cut or file your own nails right before your appointment unless your technician asks.",
+          "Keep your ring on hand when you go, so the shape and color can be matched to it.",
+          "Pack a clear top coat or nail file for touch-ups on the day.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your wedding morning, including how your beauty appointments fit together, share your date, venue, and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should I get my nails done on the morning of my wedding?",
+        answer:
+          "Only if your ceremony is later in the day and your schedule has room. Otherwise the day before is safer, since wet polish can smudge during hair, makeup, and getting dressed.",
+      },
+      {
+        question: "Do I need to get a pedicure too?",
+        answer:
+          "Many brides do, especially with open-toe shoes or a beach ceremony. Book it near the manicure, and finish both before your hair and makeup begin so nothing gets smudged.",
+      },
+      {
+        question: "Can I do my own wedding manicure at home?",
+        answer:
+          "You can, if you are practiced and give yourself time to dry. Many brides prefer a professional for clean edges and longer wear, especially for ring photos where hands are close to the camera.",
+      },
+      {
+        question: "What if I chip a nail on my wedding day?",
+        answer:
+          "Keep a clear top coat, a small nail file, and matching polish in your emergency kit. A quick touch-up from a bridesmaid is usually enough, and dark shades show chips more than neutrals do.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/bridal-emergency-kit-checklist",
+        title: "What Should Be in a Bridal Emergency Kit?",
+        description: "A practical list for touch-ups and quick fixes.",
+      },
+      {
+        href: "/bridal/prep-guides/trial-prep",
+        title: "Bridal Trial Prep Guide",
+        description: "How to get the most out of your trial.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
