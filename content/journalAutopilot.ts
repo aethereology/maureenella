@@ -813,4 +813,139 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "what-to-wear-while-getting-ready-wedding": {
+    metaTitle: "What to Wear Getting Ready for Your Wedding",
+    excerpt:
+      "Wear something that opens down the front, like a button-up shirt or robe, so nothing goes over your head after hair and makeup. Here is what to wear and avoid.",
+    image: "/images/journal/what-to-wear-while-getting-ready-wedding.jpg",
+    imageAlt:
+      "Bride in a white button-front pajama set and fluffy slippers sits while an artist styles her hair in a bridal suite with a chandelier",
+    imagePosition: "center 40%",
+    datePublished: "2026-12-07",
+    body: [
+      {
+        type: "p",
+        text: "Wear something that opens down the front, like a button-up shirt, a robe, or a button-front pajama set. The goal is simple: nothing should have to go over your head once your hair and makeup are done. Keep your dress out of the room until the very end, and arrive with a comfortable layer you can slip off without a fuss.",
+      },
+      { type: "h2", text: "Why does a front-opening top matter so much?" },
+      {
+        type: "p",
+        text: "Pulling a tight neckline over a finished hairstyle can flatten curls, loosen pins, and smudge foundation and lipstick. A top that opens at the front slides off your shoulders instead. Wedding guides and artists tend to agree on this one point more than almost any other.",
+      },
+      {
+        type: "p",
+        text: "The same idea applies to your dress. Most brides step into their gown rather than pulling it over their head, and a good dress helper will guide it up carefully. If your dress is a pullover style, tell your artist early so they can plan the final steps around it.",
+      },
+      { type: "h2", text: "What are the best things to wear?" },
+      {
+        type: "ul",
+        items: [
+          "A robe, especially one with a belt that stays closed while you sit.",
+          "A soft button-up shirt, long or short sleeved, worn with comfortable shorts or lounge pants.",
+          "A button-front pajama set, which looks lovely in getting-ready photos.",
+          "A stretchy top with a wide, loose neckline, if buttons do not fit you comfortably. Ask your artist whether it will work with your hairstyle.",
+          "Slippers or slides that are easy to kick off before your shoes go on.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Comfort comes first. You may sit for a long stretch, so choose fabric that breathes and does not itch. Many brides pick a robe or pajama set that also works as a keepsake in the photos.",
+      },
+      { type: "h2", text: "What should I wear under a robe?" },
+      {
+        type: "p",
+        text: "Plan on something simple underneath. Robes can be short or thin, so a comfortable top and shorts or lounge pants keep you covered while you sit, stand, and move around the room. Brides often ask about bras. Some choose a strapless or seamless one, and others prefer a bandeau or a tank under the robe. If you will wear a special bra for your dress, you can put it on after your makeup is finished.",
+      },
+      {
+        type: "p",
+        text: "If you plan to try an adhesive bra, test it before the wedding. Skin can react, and your wedding morning is not the time for a surprise. Your dress shop or seamstress can advise on the right support for your gown.",
+      },
+      { type: "h2", text: "What should my bridesmaids and family wear?" },
+      {
+        type: "p",
+        text: "The same rule helps them. Anyone who will have hair or makeup done should wear a top that opens down the front. Matching robes or pajama sets are popular for getting-ready photos, and many guides suggest a coordinated color palette if you do not want everything to match exactly. White is traditionally kept for the bride, so bridesmaids often choose a color that suits your palette.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ask everyone to arrive with clean, dry hair unless your artist has asked for something different.",
+          "Keep scented oils, heavy conditioner, and styling products out of their routine that morning.",
+          "Have a button-up shirt ready for anyone who forgot, so no one has to change in a rush.",
+          "Remind guests having their makeup done to arrive with a clean, moisturized face.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your photographer is capturing getting-ready moments, tell the group ahead of time. Many photographers also like the final dressed photos to happen after everyone is in formalwear, so it helps to keep the robe photos to a set window and stay on schedule.",
+      },
+      { type: "h2", text: "When do I change into my wedding dress?" },
+      {
+        type: "p",
+        text: "Last. Your hair and makeup should be finished, your veil or hairpiece in place, and your lipstick set before the dress comes out of its bag. Then it is just a short window for getting dressed, usually with a helper or two. Ask your artist where they would like you to stand and whether anything should be added after the dress is on, such as a veil or a final touch of hairspray.",
+      },
+      {
+        type: "p",
+        text: "Before you step in, take off any jewelry that might catch on lace or beading, and wash and dry your hands. Have your shoes close by, and keep a little distance between your gown and the makeup table. If you want photos of the dress on its hanger, ask your photographer to take them before you get dressed, so the gown is not handled more than it has to be.",
+      },
+      { type: "h2", text: "Does Northeast Florida weather change what I wear?" },
+      {
+        type: "p",
+        text: "It can. In St. Augustine, Jacksonville, Palm Coast, and along the beaches, summer mornings are warm, and a thick flannel or heavy robe can leave you flushed before your makeup is even set. Choose a light cotton or satin robe, a thin button-up, or a short-sleeved pajama set. In cooler months, a soft layer you can drop quickly keeps you comfortable in older homes and venues with drafty rooms. Bring slippers either way, since floors in historic buildings can be chilly.",
+      },
+      { type: "h2", text: "What else should I bring to the getting-ready room?" },
+      {
+        type: "ul",
+        items: [
+          "A robe or button-up shirt, and slippers.",
+          "Your veil, jewelry, shoes, and dress hanger, kept in one spot.",
+          "Light snacks and water with a straw, so you can sip without lipstick marks.",
+          "A phone charger and a playlist.",
+          "Reference photos of your hair and makeup, if your artist has not already seen them.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your wedding morning, including how many people need to be styled and when, share your date, venue, and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I wear my wedding dress while my hair and makeup are done?",
+        answer:
+          "It is better to wait. Foundation, powder, and hair products can fall onto fabric, and a gown is hard to clean. Keep it on its hanger until your artist has finished.",
+      },
+      {
+        question: "Is it okay to wear a regular T-shirt while getting ready?",
+        answer:
+          "Only if it has a wide, loose neck, and even then, a front-opening top is safer. Ask your artist beforehand, since a snug neckline can disturb a finished hairstyle.",
+      },
+      {
+        question: "Should I get ready in my robe if I am going to a salon?",
+        answer:
+          "You can, but a robe may feel awkward in public. A button-up shirt with comfortable pants is a practical option, and you can bring your robe for photos afterward.",
+      },
+      {
+        question: "What should the mothers wear to their appointments?",
+        answer:
+          "A comfortable button-up shirt works well for them too. It keeps their finished hair and makeup intact when they change into their outfits, and it looks neat in family photos.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/wedding-hair-makeup-timeline-st-augustine",
+        title: "Wedding Hair and Makeup Timeline in St. Augustine",
+        description: "Plan a calm, on-time wedding morning in St. Augustine.",
+      },
+      {
+        href: "/journal/bridal-emergency-kit-checklist",
+        title: "What Should Be in a Bridal Emergency Kit?",
+        description: "A practical list for touch-ups and quick fixes.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
