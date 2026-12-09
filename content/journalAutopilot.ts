@@ -948,4 +948,155 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "when-to-color-hair-before-wedding": {
+    metaTitle: "When to Color Your Hair Before Your Wedding",
+    excerpt:
+      "Book a big color change several months out, your trial after it settles, and a final touch-up or gloss in the last week or two. Here is the full timeline.",
+    image: "/images/journal/when-to-color-hair-before-wedding.jpg",
+    imageAlt:
+      "Salon shelves with hair-care products beside framed photos of brides with finished wedding hairstyles in a bright, neutral room",
+    imagePosition: "center 40%",
+    datePublished: "2026-12-09",
+    body: [
+      {
+        type: "p",
+        text: "Plan your final color appointment for about one to two weeks before the wedding. If you are making a big change, like going lighter, darker, or adding highlights for the first time, start several months ahead so your colorist can adjust it. Keep your hair trial after the color has settled, and save only a gloss or a light refresh for the last stretch.",
+      },
+      { type: "h2", text: "When should I color my hair before my wedding?" },
+      {
+        type: "p",
+        text: "Stylists and wedding guides agree on the general shape of it. Your last color service should land close enough to the wedding that it looks fresh, and far enough away that it has softened into a natural shade. A week or two is the most common advice.",
+      },
+      {
+        type: "p",
+        text: "Many colorists warn against making your final appointment too close to the day. Brand new color can look flat, bright, or a little too even, and hair needs a few shampoos to settle. A gap also gives you room to fix anything that is not quite right.",
+      },
+      { type: "h2", text: "What if I am making a big color change?" },
+      {
+        type: "p",
+        text: "Then give yourself much more time. Going from dark to light, trying a new shade for the first time, or adding visible highlights can take more than one session. Guides suggest starting several months before the wedding, so your colorist can build the color in stages and keep your hair healthy along the way.",
+      },
+      {
+        type: "p",
+        text: "It also gives you time to change your mind. Seeing your new color in daylight, in photos, and next to white makes it easier to decide if you love it. If you do not, you can adjust it without a panic.",
+      },
+      { type: "h2", text: "Should I color my hair before or after my hair trial?" },
+      {
+        type: "p",
+        text: "Before. Your trial is the moment your artist builds and tests your wedding style, and it works best when your hair looks close to how it will on the day. Color and length can change how an updo or soft curls sit, and how pins and hairpieces blend in.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Finish any big color or cut before your trial, as a separate salon visit.",
+          "Tell your hair artist about any color plans, so they can plan around the final shade.",
+          "Bring your color details and inspiration photos to the trial.",
+          "Plan only a light touch-up or gloss between the trial and the wedding.",
+        ],
+      },
+      { type: "h2", text: "What about a gloss or toner?" },
+      {
+        type: "p",
+        text: "A gloss adds shine and softens brassy or faded tones, which is why many colorists like to schedule one in the last week or so. Opinions differ a little on exact timing, and some stylists prefer a gloss a few days out. Ask your own colorist, since the answer depends on how quickly your shade fades.",
+      },
+      {
+        type: "p",
+        text: "If your color is dark or you tend to fade fast, some colorists suggest two gloss visits before the wedding, so you can see how well it holds up. Northeast Florida sun, salt air, and pool or beach time before the wedding can all dull color, so ask about a sulfate-free shampoo and a heat protectant.",
+      },
+      { type: "h2", text: "How does a timeline look from start to finish?" },
+      {
+        type: "ul",
+        items: [
+          "Several months out: talk to your colorist about any big change and start it in stages.",
+          "A couple of months out: settle on your shade and book your hair artist, if you have not already.",
+          "Before your trial: finish any major color or cut, so the trial reflects your real hair.",
+          "One to two weeks out: have your final color or touch-up.",
+          "About a week out, or a few days if your colorist prefers: add a gloss for shine.",
+          "Wedding week: skip anything new, and keep your routine gentle.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your wedding is coming up sooner than this, do not worry. Tell your colorist your date right away, and keep the plan simple. A refresh of the color you already have is far safer than a brand new shade, and your hair artist can work with almost any healthy, well-kept color.",
+      },
+      { type: "h2", text: "What should I tell my colorist?" },
+      {
+        type: "p",
+        text: "Say that you are a bride, and share the date. A good colorist will plan your schedule backward from it. It also helps to bring a photo of your dress and your hair inspiration, so the color suits your whole look.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Your wedding date and the time of your ceremony.",
+          "Whether you plan to wear your hair up, down, or half up.",
+          "If you will use hair extensions, a veil, or a hairpiece.",
+          "Where you will be outdoors, such as a beach or an open lawn, and how long.",
+          "Any scalp or skin sensitivities, so they can plan carefully.",
+        ],
+      },
+      { type: "h2", text: "What should I avoid in the last few weeks?" },
+      {
+        type: "ul",
+        items: [
+          "A new shade you have never tried before.",
+          "A full bleach or major lightening service close to the wedding.",
+          "Home dye boxes, which are hard to predict, especially over existing color.",
+          "A big haircut, unless you plan it well ahead of your trial.",
+          "Skipping the gloss, if your colorist has recommended one.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your hair feels dry or damaged, ask your colorist about a conditioning treatment. For anything about your scalp or skin, check with a licensed professional or your doctor.",
+      },
+      { type: "h2", text: "How should I wash my hair after coloring?" },
+      {
+        type: "p",
+        text: "Follow your colorist's directions. In general, a gentle, color-safe shampoo and cooler water help color last longer. If you have just colored, many stylists suggest a day or two before the wedding so the color settles, and then clean, dry hair on the wedding day unless your artist asks for something different.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your hair around your color schedule, share your date, venue, and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I color my hair the week of my wedding?",
+        answer:
+          "Many colorists book a final touch-up or gloss that week. A full new color is riskier, because it has less time to settle, so keep that to a service you have had before.",
+      },
+      {
+        question: "Does my hair artist need to know my color before the trial?",
+        answer:
+          "Yes. Color changes how updos and curls look, so your artist should see hair that matches the day. Share any planned changes, so the trial reflects your real shade.",
+      },
+      {
+        question: "Is it okay to try highlights for the first time before my wedding?",
+        answer:
+          "It can be, with enough time. Start well ahead, tell your colorist your date, and allow room to adjust, so you are comfortable with the result long before the wedding.",
+      },
+      {
+        question: "Should my bridesmaids color their hair before the wedding too?",
+        answer:
+          "There is no rule. If they plan to, ask them to finish a week or two ahead, and to arrive with clean, dry hair so your artist can style without surprises.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/bridal/prep-guides/hair-prep",
+        title: "Bridal Hair Prep Guide",
+        description: "How to get your hair ready for the wedding day.",
+      },
+      {
+        href: "/bridal/prep-guides/trial-prep",
+        title: "Bridal Trial Prep Guide",
+        description: "How to get the most out of your trial.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
