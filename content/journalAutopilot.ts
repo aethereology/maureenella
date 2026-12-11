@@ -1099,4 +1099,144 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "should-i-wash-my-hair-before-my-wedding": {
+    metaTitle: "Wash Your Hair Before Your Wedding?",
+    excerpt:
+      "For most brides, washing the night before works best, then drying fully and skipping heavy products. Fine or oily hair may do better with a morning wash.",
+    image: "/images/journal/should-i-wash-my-hair-before-my-wedding.jpg",
+    imageAlt:
+      "Flatlay of a white hair dryer, a small styling brush, and several tubes and bottles of hair products on a white surface",
+    imagePosition: "center 40%",
+    datePublished: "2026-12-11",
+    body: [
+      {
+        type: "p",
+        text: "For most brides, the best plan is to wash your hair the night before the wedding, let it dry completely, and skip heavy conditioner, oils, and styling products. Fine or very oily hair may do better with a wash on the morning of, and some curly hair is happiest on a different schedule. The real answer is whatever your hair artist asks for, so confirm it at your trial.",
+      },
+      { type: "h2", text: "Should I wash my hair the night before my wedding?" },
+      {
+        type: "p",
+        text: "It is the most common advice from stylists, and for good reason. Hair that is washed the evening before has time to dry fully and settle. Freshly washed hair can be soft, slippery, and hard to hold in a style. Hair that has rested overnight is usually easier to pin, curl, and shape.",
+      },
+      {
+        type: "p",
+        text: "You also avoid a rushed wedding morning. Wet hair on the day takes time from your schedule, and your artist needs to start with hair that is clean and completely dry.",
+      },
+      { type: "h2", text: "Is it true that dirty hair holds a style better?" },
+      {
+        type: "p",
+        text: "Partly. A little day-old texture can help with grip, which is why some stylists like hair washed a day or so ahead. But heavy oil and buildup work against you. Greasy roots go flat, and curls slip out faster. Clean hair with a bit of natural texture is the goal, not dirty hair.",
+      },
+      { type: "h2", text: "What if I have fine or oily hair?" },
+      {
+        type: "p",
+        text: "Fine hair and hair that turns oily quickly often do better with a wash on the morning of the wedding. Those hair types can look limp by the next day, and a fresh start can give your artist more lift to work with. If you go this route, plan your wake-up time so your hair is washed and fully dry before your appointment begins.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Wash the night before if your hair is thick, dry, or slow to dry.",
+          "Wash the morning of if your hair is fine, oily, or goes flat overnight.",
+          "Use a light dry shampoo in the morning only if you need a refresh, and ask your artist first.",
+          "Not sure? Try both before your trial and see how your hair behaves.",
+        ],
+      },
+      { type: "h2", text: "What about curly or textured hair?" },
+      {
+        type: "p",
+        text: "It depends on the style. If you plan to wear your natural curls, some stylists prefer a wash on the morning of so the curls are fresh and defined. If your hair will be blow-dried or heat styled, a night-before wash is more typical. Either way, your curls need enough time to dry fully, and a satin bonnet or pillowcase helps protect them overnight.",
+      },
+      {
+        type: "p",
+        text: "Curly hair varies a lot from person to person, so this is where a conversation with your artist matters most. Our guide on curly hair prep goes into more detail.",
+      },
+      { type: "h2", text: "How should I wash it, and what should I skip?" },
+      {
+        type: "p",
+        text: "Keep it simple. Use the shampoo and conditioner you already know. Many stylists suggest shampooing well, then conditioning only from the mid-lengths to the ends, so your roots stay light. Rinse thoroughly, because leftover product can weigh hair down.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Skip deep conditioning masks the night before. They can leave hair too soft to hold a style.",
+          "Skip oils, serums, and leave-in conditioners right before your appointment.",
+          "Do not add styling products after you dry your hair. Your artist will choose what your hair needs.",
+          "Do not curl or straighten your hair before you arrive, unless you were asked to.",
+          "Make sure your hair is fully dry, including the roots and underneath.",
+        ],
+      },
+      { type: "h2", text: "How do I test my wash plan before the wedding?" },
+      {
+        type: "p",
+        text: "Use your hair trial. Ask your artist what state your hair should be in when you arrive, then follow it exactly. Notice how the style holds through the day, at dinner, and in photos. If it fell flat, tell your artist, and try the other wash schedule for the wedding.",
+      },
+      {
+        type: "p",
+        text: "It also helps to try both schedules at home on a quiet weekend. Wash one evening, style the next morning, and see how your hair behaves. Then wash in the morning and compare. Your own hair will tell you more than any general rule.",
+      },
+      { type: "h2", text: "What should I do the night before, besides washing?" },
+      {
+        type: "ul",
+        items: [
+          "Lay out your robe or button-front top, so nothing has to go over your head after styling.",
+          "Pack a small bag with the hair ties, pins, or accessories your artist asked for.",
+          "Sleep with hair loosely tied up or in a silk or satin wrap, so it keeps its shape.",
+          "Skip tight ponytails or heavy braids that leave dents.",
+          "Take care of anything new, like a treatment or product, weeks earlier, never now.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A calm night before makes a real difference. Hair responds to stress and rushing, and a steady routine keeps the morning easy for you and the whole bridal party.",
+      },
+      { type: "h2", text: "Does Florida humidity change the plan?" },
+      {
+        type: "p",
+        text: "It can. In St. Augustine, Jacksonville, Palm Coast, and along the coast, humid air can make damp hair frizz and slows drying. If you wash the night before, make sure your hair is completely dry before bed, and keep it away from damp bathroom air in the morning. If your hair gets frizzy easily, ask your artist whether a smoothing step is part of your plan.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your hair prep around your venue and timeline, share your date and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I wash my hair the morning of my wedding?",
+        answer:
+          "Yes, if it is what your artist prefers or if your hair is fine or oily. Leave plenty of time for it to dry fully, because your artist needs clean, completely dry hair to start.",
+      },
+      {
+        question: "Should I use conditioner before my wedding hair appointment?",
+        answer:
+          "A light amount on the mid-lengths and ends is usually fine. Skip heavy masks, oils, and leave-in products, since they can weigh hair down and make a style harder to hold.",
+      },
+      {
+        question: "Is dry shampoo okay on the morning of my wedding?",
+        answer:
+          "A light touch is often fine for hair that gets oily quickly, but ask your artist first. Too much can leave roots powdery or stiff and get in the way of styling.",
+      },
+      {
+        question: "Should my bridesmaids wash their hair the night before too?",
+        answer:
+          "Ask them to follow the same plan you do, unless your artist says otherwise. Clean, dry hair with no heavy products helps everyone stay on schedule and get a better result.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/bridal/prep-guides/hair-prep",
+        title: "Bridal Hair Prep Guide",
+        description: "How to get your hair ready for the wedding day.",
+      },
+      {
+        href: "/journal/curly-bridal-hair-prep",
+        title: "Curly Bridal Hair Prep",
+        description: "Prep notes for curly and textured hair.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
