@@ -1239,4 +1239,147 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "when-to-get-a-facial-before-wedding": {
+    metaTitle: "When to Get a Facial Before Your Wedding",
+    excerpt:
+      "Book your last facial about one to two weeks before the wedding, keep it gentle, and never try anything new in the final days. Here is how to plan it.",
+    image: "/images/journal/when-to-get-a-facial-before-wedding.jpg",
+    imageAlt:
+      "Smiling bride with long curly hair and a red lip, holding a colorful wildflower bouquet in a lace gown outdoors",
+    imagePosition: "center 10%",
+    datePublished: "2026-12-14",
+    body: [
+      {
+        type: "p",
+        text: "The safest time for your last facial is about one to two weeks before the wedding. Choose a gentle, familiar, hydrating treatment, not anything deep or new. That gives your skin time to settle if it gets a little red or sensitive. If you want a bigger skin plan, start months ahead with a licensed esthetician, and treat the final week as a quiet one.",
+      },
+      { type: "h2", text: "When should I get my last facial before the wedding?" },
+      {
+        type: "p",
+        text: "Most estheticians suggest finishing about a week to ten days out, and some prefer two weeks, especially for sensitive skin. Guidance varies a little from one spa to the next, so the best answer comes from your own esthetician, who knows how your skin reacts.",
+      },
+      {
+        type: "p",
+        text: "A good rule is to ask yourself one question. If your skin reacted badly, would you have time to recover? If the answer is no, move the appointment earlier.",
+      },
+      { type: "h2", text: "How early should I start getting facials?" },
+      {
+        type: "p",
+        text: "If you want a real routine, a few months is a comfortable runway. Many brides start with a consult, a deeper treatment early on, and a lighter one closer to the date. Regular, gentle facials tend to do more for your skin than one big appointment right before the wedding.",
+      },
+      {
+        type: "p",
+        text: "You do not need a long program. If your skin is healthy and you simply want a polished glow, one or two well-timed facials can be plenty. Skin concerns like acne, scarring, or stubborn dryness are a different story. Those are worth raising with a dermatologist well ahead of time.",
+      },
+      { type: "h2", text: "What should I ask my esthetician?" },
+      {
+        type: "p",
+        text: "Treat the first appointment like a planning session. Tell your esthetician your wedding date, any skin concerns, and anything you are already using at home. A good one will build a schedule around your date and tell you what to skip.",
+      },
+      {
+        type: "ul",
+        items: [
+          "How long will this treatment take to settle, and what could it look like afterward?",
+          "Is there a gentler option if my skin is sensitive or I am nervous?",
+          "Which products should I pause, and for how long?",
+          "What is the latest date you would book my last appointment?",
+          "What should I do if I get a reaction close to the wedding?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Write the answers down and share them with your makeup artist. It keeps everyone working from the same plan, and it means no surprises on the morning of.",
+      },
+      { type: "h2", text: "What about peels and stronger treatments?" },
+      {
+        type: "p",
+        text: "Peels, microneedling, and other stronger treatments need more recovery time, so they belong much earlier in your timeline. Depth matters. A light treatment may need only a short window to settle, while a stronger one can take far longer to look calm again. Ask your esthetician or dermatologist how much lead time your specific treatment needs, and plan backward from your date.",
+      },
+      {
+        type: "p",
+        text: "Whatever you choose, make sure you have had the same treatment before. A first-ever peel or laser close to the wedding is a risk that rarely pays off.",
+      },
+      { type: "h2", text: "Is it a bad idea to get a facial right before the wedding?" },
+      {
+        type: "p",
+        text: "A deep or first-time facial in the final days can backfire. Redness, flaking, or a breakout can show up a day or two later, right when the photos happen. If you love facials and want one close to the wedding, keep it soothing and familiar, and tell your esthetician your date so they can adjust.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Skip extractions in the final week or two. Even skin that does not usually break out can react.",
+          "Skip peels, dermaplaning, and waxing on your face close to the date.",
+          "Do not start new serums, acids, or retinoids. Reactions can take a day or two to appear.",
+          "Do not book a facial the day before, even a relaxing one.",
+          "Stay out of strong sun, since a burn or peeling skin is hard to cover.",
+        ],
+      },
+      { type: "h2", text: "What should I do for my skin in the final week?" },
+      {
+        type: "p",
+        text: "Keep it boring. Use the cleanser and moisturizer you already know, drink water, and sleep when you can. A simple hydrating mask you have used before is fine. Avoid anything thick that leaves residue, since your makeup artist wants smooth, calm skin to start with.",
+      },
+      {
+        type: "p",
+        text: "If a blemish shows up, resist picking it. Squeezing usually makes a spot redder and slower to heal, and a flat red mark is much easier to cover than a scab. A makeup artist can conceal a small breakout well, so mention it at your appointment and keep the rest of your routine unchanged.",
+      },
+      { type: "h2", text: "How does this fit with my makeup trial?" },
+      {
+        type: "p",
+        text: "Your skin and your makeup work as a team. Try to book your trial after your skin plan is settled, so your artist sees skin close to how it will look on the wedding day. Wear the skincare you plan to use that morning, and tell your artist about any treatment you have had recently.",
+      },
+      {
+        type: "p",
+        text: "If you have sensitive skin, bring it up early so products can be chosen without surprises. Our makeup prep guide covers the wedding-week basics, and our post on making wedding makeup last all day shows how skin prep ties into longevity.",
+      },
+      { type: "h2", text: "Does Florida weather change the plan?" },
+      {
+        type: "p",
+        text: "A little. In St. Augustine, Jacksonville, Palm Coast, and along the coast, sun is strong for much of the year, even in winter. A fresh facial can leave skin more sensitive to sun, so wear sunscreen and shade your face the days that follow. Humidity can also make skin look shiny by midday, which is another reason to keep your routine light and lean on makeup that is chosen for your skin.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your makeup around your skin, share your date and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I get a facial the day before my wedding?",
+        answer:
+          "It is best not to. Even a gentle facial can leave redness or cause a breakout that shows up the next day. A calm routine at home is a safer choice for the day before.",
+      },
+      {
+        question: "Should I tell my makeup artist about my facial?",
+        answer:
+          "Yes. Mention any facial, peel, or new product when you book and at your trial. It helps your artist choose products and prep steps that suit how your skin is behaving.",
+      },
+      {
+        question: "Is a bridal facial necessary?",
+        answer:
+          "No. A steady routine, good sleep, and water go a long way. A facial is a nice extra for many brides, but nobody needs one to look great on the day.",
+      },
+      {
+        question: "What if I get a breakout right before the wedding?",
+        answer:
+          "Do not pick at it. Keep your routine simple, treat it gently, and let your makeup artist know. A small blemish can usually be concealed well on the wedding day.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/how-to-make-wedding-makeup-last-all-day",
+        title: "How to Make Wedding Makeup Last All Day",
+        description: "Skin prep and layering for makeup that holds up.",
+      },
+      {
+        href: "/bridal/prep-guides/makeup-prep",
+        title: "Bridal Makeup Prep Guide",
+        description: "How to get your skin ready for the wedding day.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
