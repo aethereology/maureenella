@@ -1382,4 +1382,150 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "eyebrows-before-wedding": {
+    metaTitle: "When to Get Your Eyebrows Done Before a Wedding",
+    excerpt:
+      "Get waxed or threaded a few days before the wedding, tinted a little earlier, and book lamination or permanent brows weeks ahead. Here is the full timeline.",
+    image: "/images/journal/eyebrows-before-wedding.jpg",
+    imageAlt:
+      "Maureen Ella in a cream blazer with dark wavy hair and bangs, checking her makeup in a hand mirror",
+    imagePosition: "center 30%",
+    datePublished: "2026-12-16",
+    body: [
+      {
+        type: "p",
+        text: "The best time for your final brow appointment is a few days before the wedding, not the day before. Waxing or threading usually works best about two to three days out, tinting a little earlier, and lamination about one to two weeks ahead. Permanent options like microblading or powder brows need a month or more to heal, so they belong much earlier. If you are changing your shape, start growing your brows out long before any of that.",
+      },
+      { type: "h2", text: "How far ahead should I get my brows done?" },
+      {
+        type: "p",
+        text: "The honest answer is that it depends on the treatment. Each one has a different healing window, and sources do not agree on exact days. A good plan works backward from the wedding, starting with the treatment that needs the longest recovery.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Growing out or reshaping: as many months ahead as you can, ideally the whole planning season.",
+          "Microblading or powder brows: many weeks ahead, with time for a touch-up.",
+          "Lamination: about one to two weeks ahead, after a practice round if it is your first.",
+          "Tinting or henna: roughly a week to a few days ahead.",
+          "Waxing or threading: about two to three days ahead.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Whatever you choose, tell your brow professional your wedding date at the first appointment. They can set the schedule for you and tell you what to skip.",
+      },
+      { type: "h2", text: "When should I wax or thread my eyebrows?" },
+      {
+        type: "p",
+        text: "Most brow pros and bridal artists suggest two to three days before the wedding. That gives any redness or tenderness time to settle, and the shape still looks fresh in photos. Threading tends to be gentler on the skin than waxing, but redness fades at different speeds for different people, and sensitive skin can take longer.",
+      },
+      {
+        type: "p",
+        text: "Avoid same-day or day-before appointments, even if you have done it a hundred times. Skin sometimes reacts when you are tired and stressed, and a swollen or blotchy brow area is harder to cover than a few stray hairs. If you are not sure how your skin reacts, book a test appointment a few weeks earlier and watch how it looks the next morning.",
+      },
+      { type: "h2", text: "What about brow tinting, henna, or lamination?" },
+      {
+        type: "p",
+        text: "Tinting and henna can look darker and more intense in the first day or two, then soften. That is why most artists suggest booking it several days before the wedding, not right before. Lamination, which brushes the hairs upward and sets them in place, usually needs a little time to settle, so many brides book it one to two weeks ahead.",
+      },
+      {
+        type: "p",
+        text: "If you have never tried either one, do a practice round first. Some skin reacts to tint or lamination products, and a patch test is a smart step. Brows that look bolder than you expected a week before the wedding are much easier to fix than brows that look bolder the day of.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ask for a patch test before any tint, henna, or lamination.",
+          "Skip peels, strong exfoliants, and facials for a while before a lamination, as your brow pro advises.",
+          "Follow the aftercare closely, including keeping the area dry for the first day or so.",
+        ],
+      },
+      { type: "h2", text: "When should I get microblading or powder brows?" },
+      {
+        type: "p",
+        text: "Permanent and semi-permanent brow work needs the most lead time. The color often looks darker at first and softens as it heals, and most artists want a touch-up visit after the first session. That means you need room for two healing windows, not one. Many sources suggest finishing the whole process well over a month before the wedding, and some suggest starting several months ahead.",
+      },
+      {
+        type: "p",
+        text: "If your wedding is close, it is usually wiser to skip a new permanent treatment. A rushed first session leaves no time to fix anything. Talk to a licensed professional about what is realistic for your date, and let them see your skin and hair growth before you decide.",
+      },
+      { type: "h2", text: "Should I grow out my brows before the wedding?" },
+      {
+        type: "p",
+        text: "If you have over-plucked or over-waxed for years, giving your brows a long runway helps. Starting many months ahead lets the hair fill in so your artist, or your brow pro, has more to work with. Resist the urge to fix every gap yourself in the final weeks, because over-plucking close to the date is hard to undo.",
+      },
+      {
+        type: "p",
+        text: "Try not to change your natural shape dramatically either. Brows frame your whole face, and a very different shape can feel odd in the mirror and in photos. A softer, well-groomed version of your own brows almost always looks best.",
+      },
+      { type: "h2", text: "What will my makeup artist do with my brows?" },
+      {
+        type: "p",
+        text: "Your makeup artist can fill in sparse areas, define the shape, and set the hairs so they hold through the day. They are not there to reshape the brows from scratch. That is why timing matters. When your brows are groomed a few days ahead and your skin is calm, your artist can work with what is there and keep the look natural.",
+      },
+      {
+        type: "p",
+        text: "Bring this up at your trial. Show your artist your brows as they will be at the wedding, and say what you like and do not like. If you have lamination, tint, or permanent brow work, mention it so your artist can choose the right products. In Northeast Florida, humidity and heat matter too. Brow products that hold up in St. Augustine, Jacksonville, or Palm Coast air are worth discussing, especially for outdoor ceremonies.",
+      },
+      { type: "h2", text: "What should I avoid in the final days?" },
+      {
+        type: "ul",
+        items: [
+          "Do not try a new brow treatment, product, or serum.",
+          "Do not pluck or trim at home to fix small things. A few stray hairs rarely show.",
+          "Do not book a brow appointment on the same day or the day before.",
+          "Do not skip the patch test if you are trying a tint or lamination.",
+          "Do not worry about perfect symmetry. Real faces are not perfectly symmetrical.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep your regular skincare simple that week and drink plenty of water. If your skin looks irritated around the brows, tell your makeup artist so they can plan around it.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. If you would like help planning your beauty timeline around your wedding date, share your date and details when you request availability.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can I get my eyebrows done the day before my wedding?",
+        answer:
+          "It is best not to. Redness, tenderness, or a reaction can show up for a day or two, so most pros suggest a few days of buffer before the wedding.",
+      },
+      {
+        question: "Should I tint my eyebrows before the wedding?",
+        answer:
+          "It can help, especially if your brows are light or sparse. Book it several days ahead so the color can settle, and do a patch test if it is your first time.",
+      },
+      {
+        question: "Is it okay to get my brows waxed if I have sensitive skin?",
+        answer:
+          "Ask your brow pro about threading or a gentler method, and book a test appointment weeks ahead. Keep the final appointment a few days before the wedding so any redness fades.",
+      },
+      {
+        question: "Do I need to bring anything about my brows to my makeup trial?",
+        answer:
+          "Come with your brows groomed as they will be on the wedding day, and tell your artist about any tint, lamination, or permanent brow work you have had.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/when-to-get-a-facial-before-wedding",
+        title: "When to Get a Facial Before Your Wedding",
+        description: "Plan your last facial around a calm, familiar routine.",
+      },
+      {
+        href: "/bridal/prep-guides/makeup-prep",
+        title: "Bridal Makeup Prep Guide",
+        description: "How to get your skin ready for the wedding day.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
