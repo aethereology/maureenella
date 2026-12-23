@@ -1817,4 +1817,135 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "wedding-hairstyle-for-dress-neckline": {
+    metaTitle: "Wedding Hairstyle for Your Dress Neckline",
+    excerpt:
+      "Match your hair to your neckline: updos for high necks and halters, half-up for V-necks, and almost anything for strapless. Here is how to choose.",
+    image: "/images/journal/wedding-hairstyle-for-dress-neckline.jpg",
+    imageAlt:
+      "Two artists finishing a bride's low updo with a jeweled floral hairpiece while she wears a white robe",
+    imagePosition: "center",
+    datePublished: "2026-12-23",
+    body: [
+      {
+        type: "p",
+        text: "Choose a style that lets your neckline be seen. In general, high necks and halters look best with hair up, V-necks and off-the-shoulder gowns suit updos or half-up styles, and strapless gowns work with almost anything. Open backs do best with hair lifted or kept low and clean. These are guidelines, not rules, so your hair texture, veil, and venue get a vote too.",
+      },
+      { type: "h2", text: "What is the basic rule for matching hair to a neckline?" },
+      {
+        type: "p",
+        text: "Most stylists describe it as framing. The neckline is the dress's focal point, and your hair should either leave it clear or echo its shape. Long hair that falls over the front of a detailed bodice, or across the back of an open-back gown, hides the thing you picked the dress for.",
+      },
+      {
+        type: "p",
+        text: "That said, sources disagree on a few necklines, and good artists adjust for the person. A style that flatters one bride's face and shoulders can feel heavy on another. Treat the pairings below as a starting point for your trial.",
+      },
+      { type: "h2", text: "Which hairstyle works with a strapless or sweetheart neckline?" },
+      {
+        type: "p",
+        text: "Strapless is the most flexible neckline. Hair down, half-up, braided, or fully up can all work. Many artists lean toward a loose bun or chignon when they want a clean line across the shoulders, and a half-up style when an updo feels too formal.",
+      },
+      {
+        type: "p",
+        text: "A sweetheart neckline gives you similar freedom. Here the choice often comes down to jewelry. Hair that is up shows off a necklace and earrings. Hair that is down tends to pair better with earrings that draw the eye toward the neckline.",
+      },
+      { type: "h2", text: "What about a V-neck, halter, or high neck?" },
+      {
+        type: "ul",
+        items: [
+          "V-neck: half-up styles, a sleek low ponytail, or a softly pulled-back look keep the V clear. Soft waves swept to one side can work too, as long as hair does not cover the neckline.",
+          "Halter: most guides favor hair up or back, such as a chignon, a sleek ponytail, or a high bun, to show the shoulders and upper back. A few stylists argue for loose, low styles to balance the look, so try both.",
+          "High neck: an updo is the usual answer, since long hair left down can make the neck look shorter and hide the detail. A twist, a low bun, or a half-up style with most of the hair pinned up are common picks.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Boat necks and square necks fall in a similar family. A low bun or sleek ponytail suits the clean lines of a boat neck, and a textured updo or soft waves add some softness to a square neckline.",
+      },
+      { type: "h2", text: "How do I style my hair for an off-the-shoulder or open-back dress?" },
+      {
+        type: "p",
+        text: "Off-the-shoulder gowns are flexible. A sleek low bun or soft updo leaves the shoulder line and any necklace visible, while loose waves or a low ponytail feel romantic and relaxed. If the gown has lace or heavy detail at the shoulders, a simpler style usually lets it shine.",
+      },
+      {
+        type: "p",
+        text: "For open or low backs, advice varies. Some artists suggest a clean, low updo so nothing hides the back. Others prefer hair lifted high or pinned to one side. A braid or a centered fall that points toward the back instead of over it is another option. Your photographer will likely shoot the back of the dress, so ask your artist to check that the hair shows off buttons, a corset back, or lace.",
+      },
+      { type: "h2", text: "Does my veil change the answer?" },
+      {
+        type: "p",
+        text: "It can. A veil needs something to anchor to, and the hairstyle has to hold its weight. A long or heavy veil needs a denser, more secure base than a simple single-tier one. If the veil has not arrived yet, tell your artist what type it will be.",
+      },
+      {
+        type: "p",
+        text: "Bring the real veil and any headpiece to your trial if you can. Check that the comb sits securely without pulling the style, and look at the side view. On a high neckline, a bulky bun or a comb set too high shows up from the side.",
+      },
+      { type: "h2", text: "How do heat and humidity change the choice in Northeast Florida?" },
+      {
+        type: "p",
+        text: "In St. Augustine, Jacksonville, Palm Coast, Ponte Vedra, and Amelia Island, outdoor weddings can mean humidity, sea breeze, and long hours. Many salons say updos hold up better in humid weather, because there are fewer loose strands for moisture to act on. Low chignons, braided buns, and twists are popular for that reason.",
+      },
+      {
+        type: "p",
+        text: "Hair down can still work for some hair types, with the right prep and realistic expectations about frizz and volume. A common middle ground is an updo for the ceremony and photos, then a softer half-up style or ponytail for the reception. If humidity worries you, ask whether your trial can be planned with the weather in mind.",
+      },
+      { type: "h2", text: "How can I be sure before the wedding day?" },
+      {
+        type: "p",
+        text: "Do a trial in your dress, or close to it. Stylists often suggest wearing a top in a similar color and neckline, and bringing photos of the front, back, and sides of the gown. Take your own photos from the front, back, and side before you leave the chair.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Photos of the dress neckline and back, plus your veil, headpiece, and any earrings or necklace.",
+          "Two or three inspiration photos, and a note on what you like in each.",
+          "A sense of the venue and time of day, since wind, sun, and shade affect the plan.",
+          "Any hair color or length changes you are planning before the wedding.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. When you are ready, share your date, venue, and dress details when you request availability, and bring a photo of your neckline to the conversation.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Should my hair be up if my dress has a lot of detail?",
+        answer:
+          "Often, yes. An updo or a half-up style keeps the bodice, shoulders, and back visible. If you want hair down, choose a softer, simpler texture so it does not compete with the detail.",
+      },
+      {
+        question: "Can I wear my hair down with a V-neck dress?",
+        answer:
+          "You can, as long as the hair does not cover the neckline. Soft waves swept to one side, or a half-up style that keeps hair back from the chest, tend to work best.",
+      },
+      {
+        question: "Does my hair length matter when choosing for a neckline?",
+        answer:
+          "Yes. Shorter or layered hair often suits half-up styles or sleek, low looks better than a full bun. Fine hair may also need extra security to hold pins. Your artist can tell you what your hair will do.",
+      },
+      {
+        question: "Should I pick my dress first or my hairstyle first?",
+        answer:
+          "Dress first. The neckline, back, and veil shape the hair plan, so it is easier to match the hair to the gown. Share photos of the dress as early as you can.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/bridal/prep-guides/trial-prep",
+        title: "Trial Prep Guide",
+        description: "How to prepare so your trial turns inspiration into a plan.",
+      },
+      {
+        href: "/journal/wedding-hair-up-or-down",
+        title: "Wedding Hair: Up or Down?",
+        description: "How to choose between an updo and a down style.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };
