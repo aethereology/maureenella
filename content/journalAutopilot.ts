@@ -1948,4 +1948,135 @@ export const AUTOPILOT_BODIES: Record<string, AuthoredArticle> = {
       },
     ],
   },
+  "maid-of-honor-wedding-day-duties": {
+    metaTitle: "What Does the Maid of Honor Do on the Day?",
+    excerpt:
+      "On the wedding day, the maid of honor keeps the bride calm, fed, and on time, then holds her bouquet, helps with the dress, and gives a toast. Here is the full list.",
+    image: "/images/journal/maid-of-honor-wedding-day-duties.jpg",
+    imageAlt:
+      "A smiling bride in a white slip shows her phone to a bridesmaid while two artists finish her hair in a bright room",
+    imagePosition: "center 40%",
+    datePublished: "2026-12-25",
+    body: [
+      {
+        type: "p",
+        text: "On the wedding day, the maid of honor is the bride's right hand. She keeps the morning on schedule, makes sure the bride eats and drinks water, and stays close with a small emergency kit. At the ceremony she usually holds the bouquet and helps with the dress, and she often signs the marriage license as a witness. At the reception she typically gives a toast. The exact list varies, so agree on it with the bride ahead of time.",
+      },
+      { type: "h2", text: "What does the maid of honor do while the bride is getting ready?" },
+      {
+        type: "p",
+        text: "The morning is where she matters most. Most wedding guides describe her as the timekeeper. She knows when hair and makeup start, who goes in which chair, and when everyone needs to be dressed and out the door. She does not have to run the day, but she should have a copy of the timeline and keep an eye on the clock.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Know the schedule and gently move people along when it slips.",
+          "Make sure the bridesmaids arrive on time, with clean, dry hair and any requested outfits.",
+          "Keep the room calm, cool, and positive. Music and snacks help.",
+          "Bring water and something easy to eat, because brides forget to eat.",
+          "Hold the phone, the pins, and the to-do list so the bride does not have to.",
+        ],
+      },
+      {
+        type: "p",
+        text: "It also helps if she asks the bride a few questions the week before. Who needs to be where, and when? Are there any must-have photos with family during the morning? Does the bride want quiet or a lively room? Knowing the answers lets the maid of honor protect the mood, and the schedule, without the bride having to say a word on the day.",
+      },
+      { type: "h2", text: "How can she help with hair and makeup?" },
+      {
+        type: "p",
+        text: "Hair and makeup run on a plan, and the plan only works if people show up ready. Hair usually comes first, then makeup, and the bride is often scheduled last or near last so her look is freshest for photos. The maid of honor can help by getting the rest of the party into their chairs on time and by keeping the space clear so the artists can work near good light.",
+      },
+      {
+        type: "p",
+        text: "She can also be the bride's second pair of eyes. Once the artists finish, she can spot anything that needs a tweak before the dress goes on, like a loose pin or a smudge. The dress should go on only after hair and makeup are fully done, and she can help the bride step into it without touching her style. A button-front top or robe makes that much easier.",
+      },
+      { type: "h2", text: "What does she do at the ceremony?" },
+      {
+        type: "ul",
+        items: [
+          "Hold the bride's bouquet during the vows and ring exchange, along with her own.",
+          "Fluff the dress and arrange the train and veil before the walk down the aisle and for photos.",
+          "Keep a tissue ready for happy tears.",
+          "Sign the marriage license as a witness, if the couple's state asks for witnesses. Couples should check local rules.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Sources differ on small details, like who holds the groom's ring. Settle those with the bride and the planner or officiant before the day so no one is guessing at the altar.",
+      },
+      { type: "h2", text: "What does the maid of honor do at the reception?" },
+      {
+        type: "p",
+        text: "The best-known job is the toast. It is traditional rather than required, so a short toast or a written note is fine for someone who dislikes public speaking. Keep it warm, keep it short, and keep it suitable for every age in the room. She should stay nearby when the toast is coming, not off packing up gifts.",
+      },
+      {
+        type: "p",
+        text: "She also checks the bustle, helps the bride eat and drink, gathers people for photos, the cake cutting, and the bouquet toss, and joins the dancing. If the bride needs to freshen up, she can carry the lip color and a few tissues. Small problems should be handled quietly so the couple can enjoy the night.",
+      },
+      { type: "h2", text: "Is she in charge of vendors?" },
+      {
+        type: "p",
+        text: "Often she is a point of contact when there is no planner, but it should never fall entirely on her. If you have a coordinator or a venue contact, they should take vendor questions. Share the schedule and key phone numbers with the maid of honor anyway, so she knows who to call if something runs late.",
+      },
+      { type: "h2", text: "What should a maid of honor pack?" },
+      {
+        type: "ul",
+        items: [
+          "Safety pins, fashion tape, and a small sewing kit.",
+          "Pain reliever, bandages, and blotting papers.",
+          "Lip color, a mirror, and tissues for touch-ups, if your artist suggests them.",
+          "Snacks, water, and a straw, so the bride can drink without smudging her lipstick.",
+          "A printed copy of the timeline and the bride's vendor list.",
+        ],
+      },
+      { type: "h2", text: "Does the Northeast Florida setting change anything?" },
+      {
+        type: "p",
+        text: "A little. For weddings in St. Augustine, Jacksonville, Palm Coast, Ponte Vedra, and Amelia Island, humidity and heat are part of the plan. The maid of honor can keep a cool, shaded spot for the bride between photos, carry blotting papers, and keep water within reach. If the getting-ready room is warm, a fan or cooler air helps the makeup stay in place, so ask the venue about it ahead of time.",
+      },
+      {
+        type: "p",
+        text: "Maureen Ella provides bridal hair and makeup in St. Augustine, Jacksonville, Palm Coast, and across Northeast Florida. When you are ready, share your date, venue, and getting-ready plans when you request availability, and we can talk through a morning schedule that gives your maid of honor an easy job.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does the maid of honor have to give a speech?",
+        answer:
+          "No. A toast is traditional but not required. If public speaking is stressful, she can give a short toast, read a note, or raise a glass. Talk it over with the bride early.",
+      },
+      {
+        question: "Should the maid of honor get her hair and makeup done first?",
+        answer:
+          "Not necessarily. Many artists book the bride near the end so her look stays fresh, and the maid of honor can go early so she is free to help. Your artist will build the order around the day.",
+      },
+      {
+        question: "Who holds the bride's bouquet during the ceremony?",
+        answer:
+          "The maid of honor usually does, along with her own flowers, while the bride exchanges rings. Go over this at the rehearsal so everyone knows where to stand.",
+      },
+      {
+        question: "What if the bride does not have a maid of honor?",
+        answer:
+          "Choose a trusted friend or family member to be the point person, or lean on a planner or venue coordinator. The tasks matter more than the title.",
+      },
+    ],
+    relatedLinks: [
+      {
+        href: "/journal/who-stays-with-the-bride-the-night-before",
+        title: "Who Stays With the Bride the Night Before?",
+        description: "How to choose, plus a calm night-before beauty plan.",
+      },
+      {
+        href: "/journal/bridal-emergency-kit-checklist",
+        title: "Bridal Emergency Kit Checklist",
+        description: "What to keep on hand for the wedding day.",
+      },
+      {
+        href: "/bridal/services",
+        title: "Bridal Services",
+        description: "Bridal hair and makeup in Northeast Florida.",
+      },
+    ],
+  },
 };

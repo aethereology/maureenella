@@ -395,5 +395,11 @@
     "title": "What wedding hairstyle goes with my dress neckline?",
     "category": "bridal-prep",
     "priority": "high"
+  },
+  {
+    "slug": "maid-of-honor-wedding-day-duties",
+    "title": "What does the maid of honor do on the wedding day?",
+    "category": "planning-etiquette",
+    "priority": "high"
   }
 ]
